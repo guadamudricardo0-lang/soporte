@@ -1,0 +1,14 @@
+@echo off
+echo Iniciando mantenimiento basico del sistema...
+echo.
+
+echo 1. Limpiando cache de DNS para mejorar la conexion...
+ipconfig /flushdns
+echo.
+
+echo 2. Eliminando archivos temporales del usuario...
+del /q /f /s %temp%\*
+echo.
+
+echo Mantenimiento completado con exito.
+pause
